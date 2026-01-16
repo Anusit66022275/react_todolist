@@ -1,0 +1,118 @@
+/* src/index.css */
+:root {
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+}
+
+/* Navbar - ปรับให้ชื่ออยู่ตรงกลางและกดไม่ได้ */
+.navbar {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 1.2rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.nav-content {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center; /* จัดชื่อไว้ตรงกลาง */
+  align-items: center;
+}
+.nav-brand {
+  font-weight: 900;
+  color: var(--primary);
+  font-size: 1.6rem;
+  letter-spacing: -1px;
+}
+
+/* Layout */
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Cards สำหรับหน้าเพิ่มงาน */
+.card {
+  background: var(--card);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+/* Todo Item - กรอบรายการที่บันทึกแล้ว */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1.5rem;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 1.2rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.todo-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary);
+}
+
+/* Form & Inputs */
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 0.8rem;
+}
+.input-field {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid #f1f5f9;
+  border-radius: 0.8rem;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+.input-field:focus {
+  border-color: var(--primary);
+  outline: none;
+  background: white;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 0.8rem;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  width: 100%;
+}
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+.btn-ghost {
+  background: #f1f5f9;
+  color: var(--text-muted);
+}
